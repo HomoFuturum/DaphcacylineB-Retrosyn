@@ -1,0 +1,10 @@
+# Python 3.12 – RDKit ships as a wheel, so no conda is required.
+rdkit==2026.9.2
+numpy==2.5.5
+matplotlib==3.11.2
+pillow==13.0.0
+python-pptx==1.0.2
+
+# External programs (not pip-installable):
+#   xTB 6.8.0     https://github.com/grimme-lab/xtb  (conformer optimisation)
+#   ORCA 6        https://www.faccts.de/orca          (GFN2-xTB OptTS/FREQ/IRC, B97-3c)

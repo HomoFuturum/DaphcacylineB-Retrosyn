@@ -1,0 +1,35 @@
+# ---- local environment / tooling
+.venv/
+.uvcache/
+tools/
+__pycache__/
+*.pyc
+.claude/
+G16W/
+
+# ---- third-party literature: kept locally, not redistributed
+*.pdf
+
+# ---- Gaussian scratch and raw output
+gaussian/*.chk
+gaussian/*.out
+
+# ---- ORCA job directories (raw stdout, ~1 GB on disk).
+#      Curated results are tracked instead: DA/orca/geometries, *.csv, *.md,
+#      *.png and the slide deck.
+DA/orca/runs/
+DA/orca/scan/
+DA/orca/product/
+DA/orca/product3d/
+DA/orca/freq/
+DA/orca/freqtest/
+DA/orca/ref/
+DA/orca/dft_sp/
+DA/orca/dft_sp_ts/
+DA/orca/ts/
+DA/orca/otherface/
+DA/orca/preTS/
+DA/orca/preTS_optimised/
+
+# ---- stray duplicate of data/..., kept on disk only (locked by ChemDraw)
+/Proposed retrosynthesis pathway Ravi corrected.cdxml
