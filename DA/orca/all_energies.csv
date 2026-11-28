@@ -1,0 +1,74 @@
+job,input,E_final_Eh,n_single_points,imag_modes,terminated,size_MB
+dft_sp/folded_reactant,! B97-3c,-1907.481614120253,1,0,yes,0.13
+dft_sp/otherface_d3.0,! B97-3c,-1907.426039556700,1,0,yes,0.13
+dft_sp/preTS_01_xtb2,! B97-3c,-1907.452666349793,1,0,yes,0.13
+dft_sp/preTS_02_xtb2,! B97-3c,-1907.447827514919,1,0,yes,0.13
+dft_sp/preTS_03_xtb2,! B97-3c,-1907.448458811447,1,0,yes,0.13
+dft_sp/preTS_04_xtb2,! B97-3c,-1907.447869348932,1,0,yes,0.13
+dft_sp/preTS_05_xtb2,! B97-3c,-1907.447194729134,1,0,yes,0.13
+dft_sp/preTS_06_xtb2,! B97-3c,-1907.446021104095,1,0,yes,0.13
+dft_sp/product_xtb2,! B97-3c,-1907.529474956259,1,0,yes,0.13
+dft_sp/reactant_min,! B97-3c,-1907.493222128189,1,0,yes,0.13
+dft_sp_ts/preTS_01,! B97-3c,-1907.468478959740,1,0,yes,0.13
+dft_sp_ts/preTS_02,! B97-3c,-1907.444947395592,1,0,yes,0.13
+dft_sp_ts/preTS_03,! B97-3c,-1907.445474694977,1,0,yes,0.13
+dft_sp_ts/preTS_04,! B97-3c,-1907.444892460729,1,0,yes,0.13
+dft_sp_ts/preTS_05,! B97-3c,-1907.444163653245,1,0,yes,0.13
+dft_sp_ts/preTS_06,! B97-3c,-1907.443138588172,1,0,yes,0.13
+dft_sp_ts/product_closed,! B97-3c,-1907.524996621245,1,0,yes,0.13
+otherface/forced/rank122/d2.3,! XTB2 OPT,-129.526999944870,22,0,yes,1.56
+otherface/forced/rank122/d2.6,! XTB2 OPT,-129.552524643830,14,0,yes,1.0
+otherface/forced/rank122/d3.0,! XTB2 OPT,-129.585965346090,35,0,yes,2.48
+otherface/forced/rank197/d2.6,! XTB2 OPT,-129.717598158000,49,0,yes,3.46
+otherface/forced/rank197/d3.0,! XTB2 OPT,-129.613297726610,29,0,yes,2.05
+otherface/forced/rank2/d2.3,! XTB2 OPT,-129.725123651640,28,0,yes,2.05
+otherface/forced/rank2/d2.6,! XTB2 OPT,-129.717131685890,38,0,yes,2.69
+otherface/forced/rank2/d3.0,! XTB2 OPT,-129.619059573370,48,0,yes,3.39
+otherface/forced/rank23/d3.0,! XTB2 OPT,-129.613319913730,58,0,yes,4.08
+otherface/forced/rank64/d3.0,! XTB2 OPT,-129.691975709920,173,0,yes,12.38
+otherface/ts_other,! XTB2 OptTS,-129.632935425170,183,0,yes,15.17
+otherface/ts_other64,! XTB2 OptTS,-129.692678013840,67,0,yes,5.48
+product,! XTB2 OPT,-129.729398623080,12,0,yes,0.88
+ref/irc_product_end_opt,! XTB2 OPT,-129.729418994080,36,0,yes,2.6
+ref/irc_reactant_end_opt,! XTB2 OPT,-129.635185528020,20,0,yes,1.41
+ref/product_opt,! XTB2 OPT,-129.720286119010,21,0,yes,1.52
+ref/reactant_freq,! XTB2 FREQ,-129.643903625570,2,0,yes,1.06
+runs/preTS_01_d2.3,! XTB2 OPT,-129.548586824370,20,0,yes,1.42
+runs/preTS_01_d2.6,! XTB2 OPT,-129.581475409170,15,0,yes,1.07
+runs/preTS_01_d3.0,! XTB2 OPT,-129.610688836210,92,0,yes,6.58
+runs/preTS_02_d2.3,! XTB2 OPT,-129.717911583140,29,0,yes,2.12
+runs/preTS_02_d2.6,! XTB2 OPT,-129.711310554850,49,0,yes,3.46
+runs/preTS_02_d3.0,! XTB2 OPT,-129.613485403470,24,0,yes,1.7
+runs/preTS_03_d2.3,! XTB2 OPT,-129.725436457480,36,0,yes,2.62
+runs/preTS_03_d2.6,! XTB2 OPT,-129.718147999430,35,0,yes,2.46
+runs/preTS_03_d3.0,! XTB2 OPT,-129.618032809020,21,0,yes,1.48
+runs/preTS_04_d2.3,! XTB2 OPT,-129.725432738010,36,0,yes,2.62
+runs/preTS_04_d2.6,! XTB2 OPT,-129.718172844160,37,0,yes,2.6
+runs/preTS_04_d3.0,! XTB2 OPT,-129.618088458190,21,0,yes,1.48
+runs/preTS_05_d2.3,! XTB2 OPT,-129.723518921120,31,0,yes,2.26
+runs/preTS_05_d2.6,! XTB2 OPT,-129.717032712620,32,0,yes,2.26
+runs/preTS_05_d3.0,! XTB2 OPT,-129.616928182480,22,0,yes,1.56
+runs/preTS_06_d2.3,! XTB2 OPT,-129.724682118060,32,0,yes,2.33
+runs/preTS_06_d2.6,! XTB2 OPT,-129.716015149740,36,0,yes,2.53
+runs/preTS_06_d3.0,! XTB2 OPT,-129.615653293790,56,0,yes,3.94
+scan/d2.7,! XTB2 OPT,-129.703939870120,10,0,yes,0.73
+scan/d2.8,! XTB2 OPT,-129.683518484480,9,0,yes,0.66
+scan/d2.9,! XTB2 OPT,-129.659490948990,35,0,yes,2.47
+ts/preTS_01_irc,! XTB2 IRC,-129.618108367970,1,0,yes,0.09
+ts/preTS_01_optts,! XTB2 OptTS,-129.618108367550,124,0,yes,9.97
+ts/preTS_01_tsfreq,! XTB2 FREQ,-129.618108367040,2,1,yes,1.06
+ts/preTS_02_irc,! XTB2 IRC,-129.613229264860,1,0,yes,0.09
+ts/preTS_02_optts,! XTB2 OptTS,-129.613229264440,7,0,yes,0.52
+ts/preTS_02_tsfreq,! XTB2 FREQ,-129.613229263580,2,1,yes,1.06
+ts/preTS_03_irc,! XTB2 IRC,-129.617994077970,1,0,yes,0.09
+ts/preTS_03_optts,! XTB2 OptTS,-129.617994077980,13,0,yes,1.01
+ts/preTS_03_tsfreq,! XTB2 FREQ,-129.617994076660,2,1,yes,1.06
+ts/preTS_04_irc,! XTB2 IRC,-129.618047368230,1,0,yes,0.09
+ts/preTS_04_optts,! XTB2 OptTS,-129.618047368250,14,0,yes,1.1
+ts/preTS_04_tsfreq,! XTB2 FREQ,-129.618047366410,2,1,yes,1.06
+ts/preTS_05_irc,! XTB2 IRC,-129.616874456670,1,0,yes,0.09
+ts/preTS_05_optts,! XTB2 OptTS,-129.616874456710,18,0,yes,1.47
+ts/preTS_05_tsfreq,! XTB2 FREQ,-129.616874455020,2,1,yes,1.06
+ts/preTS_06_irc,! XTB2 IRC,-129.615534805690,1,0,yes,0.09
+ts/preTS_06_optts,! XTB2 OptTS,-129.615534805680,7,0,yes,0.54
+ts/preTS_06_tsfreq,! XTB2 FREQ,-129.615534803780,2,1,yes,1.06
